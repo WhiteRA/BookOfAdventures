@@ -44,7 +44,9 @@ Beyond the headland you spot a second lighthouse. Its beam sweeps across the wat
 | Local pilot | An ASP.NET Core website with a library, character sheets and saved runs |
 | Before going live | Test on a slow connection and low-end hardware, then deploy to Debian |
 
-We’ve chosen **C# and .NET 10** for the pilot. The server will render HTML. The browser will display each passage and animate page turns and dice rolls. Our [performance targets](docs/performance.md) are **50 KB** for the initial page excluding illustrations and **5 KB** for a typical turn. We’ll measure both on the prototype.
+We’ve chosen **C# and .NET 10** for the pilot. We’ll use **PostgreSQL** for accounts, saved games and player statistics. The first console adventure will run without a database.
+
+The server will render HTML. The browser will display each passage and animate page turns and dice rolls. Our [performance targets](docs/performance.md) are **50 KB** for the initial page excluding illustrations and **5 KB** for a typical turn. We’ll measure both on the prototype.
 
 ## Contributing
 
