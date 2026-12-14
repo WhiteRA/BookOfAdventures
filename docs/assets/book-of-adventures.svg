@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 208" width="240" height="208" role="img" aria-labelledby="title">
+  <title id="title">Book Of Adventures</title>
+  <g stroke="#242131" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="120" cy="100" r="92" fill="#deaa5b" stroke-width="4"/>
+    <circle cx="120" cy="100" r="85" fill="#27394a" stroke-width="3"/>
+    <g stroke="none" fill="#ffe7ad">
+      <path d="M120 61 37 77 35 109ZM120 61l83 16 2 32Z" fill="#edbd68"/>
+      <path d="m75 33 2 10 8 2-8 2-2 10-2-10-8-2 8-2Zm89 10 1.5 7 6 1.5-6 1.5-1.5 7-1.5-7-6-1.5 6-1.5Z"/>
+      <circle cx="96" cy="31" r="2"/><circle cx="56" cy="62" r="2"/>
+      <circle cx="147" cy="33" r="2"/><circle cx="182" cy="65" r="2"/>
+    </g>
+    <g stroke-width="4">
+      <path fill="#fff0ca" d="m109 72-10 63h42l-10-63Z"/>
+      <path fill="#b44535" stroke="none" d="m105 91 25-12 2 13-29 14Z"/>
+      <path d="m109 72-10 63h42l-10-63Z" fill="none"/>
+      <path d="M120 104v8m0-77v8"/>
+      <path d="M108 53h24v19h-24z" fill="#ffcd69"/>
+      <path d="M102 53h36l-18-13Z" fill="#c14e37"/>
+      <path d="M102 70h36l-4 7h-28Z" fill="#e9b363"/>
+    </g>
+    <path d="M120 55v12" stroke="#fff4cf" stroke-width="5"/>
+    <path fill="#171e2b" stroke="none" d="m43 132 24-14 14 4 15-12 10 6 10-1 17-7 21 14 17-5 29 19v18H43Z"/>
+    <g fill="none" stroke="#f7d596" stroke-width="3">
+      <path d="M52 106q8-5 16 0t16 0m72-2q7-5 14 0t14 0m-96 23 8-7 9 3 9-2m15-2 6-4 7 5"/>
+    </g>
+    <path fill="#964331" stroke-width="5" d="M14 132q57-4 106 17 49-21 106-17l9 49q-62-7-106 9l-4 4h-10l-4-4Q67 174 5 181Z"/>
+    <path fill="#e6b46c" stroke-width="4" d="M16 122q54-10 104 21 50-31 104-21l4 50q-54-8-108 12-54-20-108-12Z"/>
+    <path fill="#ffedc7" stroke-width="4" d="M23 112q53-5 97 30 44-35 97-30l5 49q-50-6-102 21-52-27-102-21Z"/>
+    <path d="M120 142v38" stroke-width="4"/>
+    <path fill="none" stroke="#956135" stroke-width="2.5" d="M37 126q36 0 67 20m-68-10q32 0 57 14m-58-4q21 0 37 6m131-26q-36 0-67 20m68-10q-32 0-57 14m58-4q-21 0-37 6"/>
+    <path fill="#bd4834" stroke-width="3" d="m161 167 16-4 3 36-9-6-8 9Z"/>
+  </g>
+</svg>
