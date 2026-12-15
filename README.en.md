@@ -8,7 +8,7 @@
 
 Remember the books where you chose which page to turn to next? In Book Of Adventures, you decide where to go and when to risk a roll of the dice. The game keeps your character sheet up to date and applies the rules of each book.
 
-**We’re designing the game.** The repository contains the rules and development plan. There’s no playable build yet, but you can try a single choice right here.
+**We’ve started the console prototype.** You can [run the starter project](CONTRIBUTING.md#english) to check your setup. While we work on the game rules, try making a choice right here.
 
 ## The lighthouse
 

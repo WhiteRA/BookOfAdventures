@@ -2,7 +2,15 @@
 
 [English](#english) · [Концепция и оглавление документации](docs/concept.md)
 
-Мы проектируем браузерную платформу для книг-игр. Для разработки выбрали C#. Сейчас в репозитории есть документация, а приложения для запуска пока нет. Уже можно помочь проверить правила, уточнить пример или исправить опечатку.
+Мы создаём браузерную платформу для книг-игр на C#. Уже можно запустить консольный проект, проверить правила, уточнить пример или исправить опечатку.
+
+## Как запустить проект
+
+Для консольного проекта нужен .NET 10 SDK. База данных пока не нужна. В Visual Studio открой [BookOfAdventures.slnx](BookOfAdventures/BookOfAdventures.slnx) и нажми **Ctrl+F5**. Для запуска из терминала перейди в корень репозитория и выполни команду ниже.
+
+```sh
+dotnet run --project BookOfAdventures/BookOfAdventures.ConsoleApp
+```
 
 ## Куда обратиться
 
@@ -24,7 +32,13 @@
 
 ## English
 
-We’re designing a browser platform for gamebooks in C#. The repository currently contains [design documents in Russian](docs/concept.md). There’s no app to run yet.
+We’re building a browser platform for gamebooks in C#. Read the [design documents in Russian](docs/concept.md) or try the console project.
+
+Install the .NET 10 SDK. No database is required. In Visual Studio, open [BookOfAdventures.slnx](BookOfAdventures/BookOfAdventures.slnx) and press **Ctrl+F5**. You can also run the command below from the repository root.
+
+```sh
+dotnet run --project BookOfAdventures/BookOfAdventures.ConsoleApp
+```
 
 Share ideas in [Discussions](https://github.com/WhiteRA/BookOfAdventures/discussions) or report mistakes in [Issues](https://github.com/WhiteRA/BookOfAdventures/issues) with a link to the relevant section. To suggest a fix, fork the repository, edit a branch in your fork and open a pull request against `WhiteRA/BookOfAdventures` on `master`. Explain the change and check the Markdown preview, links and examples.
 
